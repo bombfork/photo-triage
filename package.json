@@ -1,0 +1,20 @@
+{
+  "name": "photo-triage",
+  "version": "1.0.0",
+  "description": "A CLI tool to organize JPEG photos by date from EXIF metadata",
+  "main": "src/index.js",
+  "bin": {
+    "photo-triage": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js --input ./in --output ./out"
+  },
+  "keywords": ["photo", "exif", "cli", "organize", "jpeg"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "exifr": "^7.1.3"
+  }
+}
